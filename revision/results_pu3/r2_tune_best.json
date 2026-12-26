@@ -1,0 +1,18 @@
+{
+ "lr": 0.03,
+ "lam_max": 0.125,
+ "smr_mean_gap": 0.0015785207563588169,
+ "mpr_mean_gap": 0.00013394032359440142,
+ "grid": {
+  "lr=0.03,lam_max=0.125": 0.0015785207563588169,
+  "lr=0.03,lam_max=0.5": 0.001591185305859053,
+  "lr=0.03,lam_max=2": 0.0016895054362554697,
+  "lr=0.1,lam_max=0.125": 0.0020422523943652944,
+  "lr=0.1,lam_max=0.5": 0.00206792056688855,
+  "lr=0.1,lam_max=2": 0.00212618108954312,
+  "lr=0.3,lam_max=0.125": 0.00686881725006082,
+  "lr=0.3,lam_max=0.5": 0.006902573485915968,
+  "lr=0.3,lam_max=2": 0.006982985176584963
+ },
+ "criterion": "mean normalized gap of the rounded relaxation (no refinement), best = min over all runs of the instance; tuning seeds 1000..1004"
+}
